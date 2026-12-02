@@ -42,6 +42,7 @@ Apps for iPhone and iPad, on the App Store.
 | **[Dreamwave Radio](https://github.com/aloth/dreamwave-radio)** · [App Store](https://apps.apple.com/app/id6790789119) | Sleep sound mixer. Layer up to three of 27 stations; most are built as they play, so they never develop the loop point that gives other noise apps away at 3am. Siri, a fading sleep timer, nine languages, no account and no network. | `SwiftUI` `AVAudioEngine` `DSP` |
 | **[Mindful Coffee](https://github.com/aloth/mindful-coffee)** · [App Store](https://apps.apple.com/app/id6742878005) | Caffeine timing against your own cortisol rhythm - when a coffee helps, and when it costs you sleep. HealthKit & iCloud sync. | `SwiftUI` `SwiftData` `HealthKit` |
 | **[Mindful Body](https://github.com/aloth/mindful-body)** · [App Store](https://apps.apple.com/app/id6760477510) | Body composition tracking with progress photos and trend analysis. HealthKit & iCloud sync. | `SwiftUI` `SwiftData` `CloudKit` |
+| **[Voucher Box](https://github.com/aloth/voucher-box)** · [App Store](https://apps.apple.com/app/id6840461979) | Private multi-currency gift card vault with partial-spend tracking, on-device Vision OCR, Face ID lock, and zero-knowledge Apple Wallet (.pkpass) export via Apple App Attest. | `SwiftUI` `SwiftData` `PassKit` `Vision` `App Attest` |
 
 ---
 
